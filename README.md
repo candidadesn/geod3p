@@ -1,6 +1,6 @@
 # GeoD3P – Geomarine Post-Processing Toolbox for Delft3D-FLOW
 
-[![DOI](https://zenodo.org/badge/DOI/ZENODO_DOI.svg)](https://doi.org/ZENODO_DOI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24772994.svg)](https://doi.org/10.5281/zenodo.24772994)
 ![Version](https://img.shields.io/badge/version-1.0-blue)
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2025a%2B-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -90,7 +90,9 @@ depth positive down; NaN = inactive / missing. Layer 1 = surface for sigma-layer
 ## How to cite
 If you use GeoD3P in your work, please cite it (see also [`CITATION.cff`](CITATION.cff) or the *Cite this repository* button):
 
-> Nusantara, C. A. D. S. (2026). *GeoD3P: Geomarine Post-Processing Toolbox for Delft3D-FLOW* (Version 1.0) [Computer software]. Geomarine Laboratory, Department of Geomatics Engineering, Institut Teknologi Sepuluh Nopember. https://doi.org/ZENODO_DOI
+> Nusantara, C. A. D. S. (2026). *GeoD3P: Geomarine Post-Processing Toolbox for Delft3D-FLOW* (Version 1.0) [Computer software]. Geomarine Laboratory, Department of Geomatics Engineering, Institut Teknologi Sepuluh Nopember. https://doi.org/10.5281/zenodo.24772995
+
+To cite all versions, use the concept DOI [10.5281/zenodo.24772994](https://doi.org/10.5281/zenodo.24772994).
 
 ## Feedback
 Bug reports and suggestions are welcome via [Issues](../../issues).

@@ -6,6 +6,11 @@ type: software
 version: "1.0"
 date-released: "2026-12-03"
 license: MIT
+doi: "10.5281/zenodo.24772994"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24772995"
+    description: "GeoD3P version 1.0"
 authors:
   - family-names: "Nusantara"
     given-names: "Candida Aulia De Silva"
