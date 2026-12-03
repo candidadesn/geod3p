@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GeoD3P: Geomarine Post-Processing Toolbox for Delft3D-FLOW"
+abstract: "Desktop application for the visualisation and analysis of Delft3D-FLOW results: maps and animations, time series, vertical sections, tidal analysis, current roses, statistics, sediment and temperature/salinity products, model health check, validation and raster export."
+type: software
+version: "1.0"
+date-released: "2026-12-03"
+license: MIT
+authors:
+  - family-names: "Nusantara"
+    given-names: "Candida Aulia De Silva"
+    affiliation: "Geomarine Laboratory, Department of Geomatics Engineering, Institut Teknologi Sepuluh Nopember (ITS)"
+keywords:
+  - Delft3D-FLOW
+  - hydrodynamic modelling
+  - post-processing
+  - coastal oceanography
+  - tidal analysis
+  - MATLAB
+repository-code: "https://github.com/candidadesn/geod3p"
