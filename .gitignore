@@ -1,0 +1,29 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+codegen/
+
+# Build output (the .exe goes to GitHub Releases, not into the repository)
+build/
+*.exe
+*.zip
+
+# Files written while using / testing GeoD3P
+*_labels.mat
+*_settings.mat
+*_log.txt
+d3d_selftest_log.txt
+tasks.txt
+timing*.txt
+compiler.txt
+build_result.txt
+
+# Delft3D output (too large for git)
+*.dat
+*.def
+
+# OS
+Thumbs.db
+.DS_Store
