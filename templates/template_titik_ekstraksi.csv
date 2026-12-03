@@ -1,0 +1,8 @@
+# Template daftar TITIK untuk ekstraksi time series dari trim. Baris berawalan # diabaikan.
+# nama : tanpa spasi (dipakai sebagai nama variabel/kolom)
+# lon, lat : koordinat (derajat desimal) ATAU isi x, y bila model berkoordinat kartesian
+# n, m : opsional, indeks grid langsung; bila diisi mengalahkan lon/lat
+nama,lon,lat,x,y,n,m
+T01,106.8800,-6.1000,,,,
+T02,106.9500,-6.0500,,,,
+T03,,,,,45,120

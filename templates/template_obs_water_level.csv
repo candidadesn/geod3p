@@ -1,0 +1,8 @@
+# Observed WATER LEVEL. Lines starting with # are ignored.
+# time    : yyyy-MM-dd HH:mm:ss (choose the time zone in the Validation tab)
+# eta     : water level (m) relative to the model datum (e.g. MSL); empty / NaN = missing
+# station, lon, lat : optional
+time,eta,station,lon,lat
+2018-07-11 00:00:00,0.12,Tanjung_Priok,106.8800,-6.1000
+2018-07-11 01:00:00,0.25,Tanjung_Priok,106.8800,-6.1000
+2018-07-11 02:00:00,0.37,Tanjung_Priok,106.8800,-6.1000

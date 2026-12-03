@@ -1,0 +1,9 @@
+# Template observasi ARUS (ADCP / current meter). Baris berawalan # diabaikan.
+# Pilih SALAH SATU pasangan kolom: (speed, dir) ATAU (u, v).
+# speed : kecepatan (m/s)     dir : arah MENUJU, derajat searah jarum jam dari utara
+# u : komponen timur (m/s)    v   : komponen utara (m/s)
+# kedalaman_m : opsional, kedalaman sensor (m, positif ke bawah dari permukaan); kosong = rata-rata kedalaman
+waktu,speed,dir,u,v,kedalaman_m,stasiun,lon,lat
+2018-01-01 00:00:00,0.21,75,,,2.0,ADCP_01,106.9000,-6.0800
+2018-01-01 00:10:00,0.24,80,,,2.0,ADCP_01,106.9000,-6.0800
+2018-01-01 00:20:00,,,0.20,0.05,2.0,ADCP_01,106.9000,-6.0800

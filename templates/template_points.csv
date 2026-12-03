@@ -1,0 +1,6 @@
+# Extraction POINTS. Lines starting with # are ignored.
+# name without spaces; lon/lat (or x/y for cartesian models); n, m = grid indices (optional, override lon/lat)
+name,lon,lat,x,y,n,m
+P01,106.8800,-6.1000,,,,
+P02,106.9500,-6.0500,,,,
+P03,,,,,45,120

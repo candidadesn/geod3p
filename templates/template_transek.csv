@@ -1,0 +1,6 @@
+# Template TRANSEK (garis penampang) untuk potongan dan perhitungan debit. Baris berawalan # diabaikan.
+# Titik-titik berurutan sepanjang garis. satu nama transek boleh punya banyak baris.
+transek,urutan,lon,lat
+TR1,1,106.8500,-6.0800
+TR1,2,106.8900,-6.0500
+TR1,3,106.9300,-6.0300

@@ -1,0 +1,8 @@
+# Observed CURRENT (ADCP / current meter). Lines starting with # are ignored.
+# Fill EITHER speed + dir OR u + v.
+# speed (m/s), dir = direction the current flows TO, degrees clockwise from north
+# u = east component (m/s), v = north component (m/s); depth = sensor depth (m, optional)
+time,speed,dir,u,v,depth,station,lon,lat
+2018-07-11 00:00:00,0.21,75,,,2.0,ADCP_01,106.9000,-6.0800
+2018-07-11 00:10:00,0.24,80,,,2.0,ADCP_01,106.9000,-6.0800
+2018-07-11 00:20:00,,,0.20,0.05,2.0,ADCP_01,106.9000,-6.0800

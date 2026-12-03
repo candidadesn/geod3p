@@ -1,0 +1,9 @@
+# Template observasi MUKA AIR. Baris berawalan # diabaikan.
+# waktu : yyyy-MM-dd HH:mm:ss (lokal atau UTC, zona waktu diisi di GUI)
+# eta   : muka air (m) terhadap datum yang sama dengan model (mis. MSL); kosong/NaN = tidak ada data
+# stasiun, lon, lat : opsional di setiap baris, boleh dihapus bila hanya satu stasiun
+waktu,eta,stasiun,lon,lat
+2018-01-01 00:00:00,0.12,Tanjung_Priok,106.8800,-6.1000
+2018-01-01 01:00:00,0.25,Tanjung_Priok,106.8800,-6.1000
+2018-01-01 02:00:00,0.37,Tanjung_Priok,106.8800,-6.1000
+2018-01-01 03:00:00,NaN,Tanjung_Priok,106.8800,-6.1000
