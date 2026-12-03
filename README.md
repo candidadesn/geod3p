@@ -73,11 +73,6 @@ The `.exe` needs the MATLAB Runtime of the same release as the MATLAB that built
 ## Conventions
 u = east, v = north (m/s); direction = where the current flows TO, degrees clockwise from north;
 velocities averaged from staggered U/V points to cell centres (active faces only) and rotated with ALFAS;
-depth positive down; NaN = inactive / missing.
-
-## Conventions
-u = east, v = north (m/s); direction = where the current flows TO, degrees clockwise from north;
-velocities averaged from staggered U/V points to cell centres (active faces only) and rotated with ALFAS;
 depth positive down; NaN = inactive / missing. Layer 1 = surface for sigma-layer models.
 
 ## Repository layout
